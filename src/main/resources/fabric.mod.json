@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "libtooltips",
+	"version": "${version}",
+	"name": "wd's Tooltips Library",
+	"description": "A Minecraft Fabric library that adds tooltips \\nto items through translation keys and (a bit) more!",
+	"authors": [
+		"Wdiscute",
+		"HakerboiYT"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/libtooltips/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"com.wdiscute.Tooltips"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
